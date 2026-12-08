@@ -1,0 +1,14 @@
+{
+  "n99_even_M3": 3,
+  "n99_even_M5": 6,
+  "n99_even_M8": 8,
+  "n99_rand_M3": 14,
+  "n99_rand_M5": 19,
+  "n99_rand_M8": 22,
+  "r_even_n5_M5": 0.9796,
+  "r_rand_n5_M5": 0.868,
+  "n99_even_M5_linear": 7,
+  "n99_even_M5_dented": 15,
+  "n_seeds": 30,
+  "target": 0.99
+}
